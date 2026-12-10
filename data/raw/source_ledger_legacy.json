@@ -1,0 +1,233 @@
+{
+  "wdi_BX.TRF.PWKR.DT.GD.ZS_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/BX.TRF.PWKR.DT.GD.ZS?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "resolved_url": "https://api.worldbank.org/v2/country/NPL/indicator/BX.TRF.PWKR.DT.GD.ZS?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:24:17.159068+00:00",
+    "sha256": "c762d312152415f6ebf433acc0a532d7245e0034977f53d961cd59602798a2ba",
+    "bytes": 8283
+  },
+  "wdi_definition_BX.TRF.PWKR.DT.GD.ZS.json": {
+    "url": "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json",
+    "retrieved_utc": "2026-12-10T09:24:11.007034+00:00",
+    "sha256": "6acbc3feaaf54a04593cfbeda6412fa789099bdfa10f7397d66f4457ef8fb94c",
+    "bytes": 1248
+  },
+  "wdi_NE.GDI.FTOT.ZS_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NE.GDI.FTOT.ZS?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "resolved_url": "https://api.worldbank.org/v2/country/NPL/indicator/NE.GDI.FTOT.ZS?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:24:17.029992+00:00",
+    "sha256": "70708c13e87365ab94769a1ca4a3c91221b6579eecb7dd12bfabdd0003b94508",
+    "bytes": 8070
+  },
+  "wdi_definition_NE.GDI.FTOT.ZS.json": {
+    "url": "https://api.worldbank.org/v2/indicator/NE.GDI.FTOT.ZS?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NE.GDI.FTOT.ZS?format=json",
+    "retrieved_utc": "2026-12-10T09:24:11.013179+00:00",
+    "sha256": "18b5ccf37931589d7c3a40252c266c6a48a2e1b0a4ca786612a802b8473fd7ec",
+    "bytes": 923
+  },
+  "wdi_NV.IND.MANF.ZS_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NV.IND.MANF.ZS?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "resolved_url": "https://api.worldbank.org/v2/country/NPL/indicator/NV.IND.MANF.ZS?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:24:16.981838+00:00",
+    "sha256": "dbbdb4b8b510a7dc0fa8a48ac2e4cd0660ecd68ac5ae57c5725fafc3ec5f1163",
+    "bytes": 7975
+  },
+  "wdi_definition_NV.IND.MANF.ZS.json": {
+    "url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json",
+    "retrieved_utc": "2026-12-10T09:24:11.014630+00:00",
+    "sha256": "54b1274c98563e9ffc9c80f402b8986a1433d3ca1bc9ce54b6922ce7749bb0a8",
+    "bytes": 1092
+  },
+  "wdi_NV.IND.MANF.KD.ZG_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NV.IND.MANF.KD.ZG?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "resolved_url": "https://api.worldbank.org/v2/country/NPL/indicator/NV.IND.MANF.KD.ZG?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:24:17.287613+00:00",
+    "sha256": "5b8e28c4c2a24631e9950e42c9079856aedf96edc5fd121282120611585c6dcf",
+    "bytes": 8319
+  },
+  "wdi_definition_NV.IND.MANF.KD.ZG.json": {
+    "url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD.ZG?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD.ZG?format=json",
+    "retrieved_utc": "2026-12-10T09:24:11.914185+00:00",
+    "sha256": "8ee19963c0ba52c929919027f9ac300fc65fa0f93d1bb605a0ef92a5d70b719e",
+    "bytes": 1035
+  },
+  "wdi_NY.GDP.MKTP.KD.ZG_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NY.GDP.MKTP.KD.ZG?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "resolved_url": "https://api.worldbank.org/v2/country/NPL/indicator/NY.GDP.MKTP.KD.ZG?date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:24:17.448599+00:00",
+    "sha256": "a63fb597a61a11fab9f939e7d8c0980f082f168c71727e12a4a86181c8a68a72",
+    "bytes": 7547
+  },
+  "wdi_definition_NY.GDP.MKTP.KD.ZG.json": {
+    "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+    "retrieved_utc": "2026-12-10T09:24:12.682020+00:00",
+    "sha256": "ed7703d841d4dde2d1cb858f0dd53229fe3e841f72abb17dbc8c950ad20c88ce",
+    "bytes": 909
+  },
+  "fred_capital.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RKNANPNPA666NRUG",
+    "resolved_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RKNANPNPA666NRUG",
+    "retrieved_utc": "2026-12-10T09:24:14.073275+00:00",
+    "sha256": "3579c2ff912193a24fa1181d4e104997cadc818aa8e16294481bf2c49515afbb",
+    "bytes": 1847
+  },
+  "fred_capital_metadata.html": {
+    "url": "https://fred.stlouisfed.org/series/RKNANPNPA666NRUG",
+    "resolved_url": "https://fred.stlouisfed.org/series/RKNANPNPA666NRUG",
+    "retrieved_utc": "2026-12-10T09:24:16.130728+00:00",
+    "sha256": "92bbd5ee0f77f54c1a507fee74b0fb77430b2a246c40c7ead58944a4f92c7f03",
+    "bytes": 75825
+  },
+  "nrb_sector_credit.xlsx": {
+    "url": "https://www.nrb.org.np/contents/uploads/2026/09/Loan-to-the-BFIs-Sectorwise.xlsx",
+    "resolved_url": "https://www.nrb.org.np/contents/uploads/2026/09/Loan-to-the-BFIs-Sectorwise.xlsx",
+    "retrieved_utc": "2026-12-10T09:24:19.789394+00:00",
+    "sha256": "98b9b8c5f2eb29dfb347a3621ce0ec551bf1a2104ea7c9498988d560f7a909b9",
+    "bytes": 34559
+  },
+  "nepal_yearbook_2023.pdf": {
+    "url": "https://giwmscdnone.gov.np/media/pdf_upload/Nepal%20Statistical%20Year%20book%202023_e3ovoqz.pdf",
+    "resolved_url": "https://giwmscdnone.gov.np/media/pdf_upload/Nepal%20Statistical%20Year%20book%202023_e3ovoqz.pdf",
+    "retrieved_utc": "2026-12-10T09:25:11.245489+00:00",
+    "sha256": "b003060889e447af3377b8231e988cd201c72e73e33866265e60577eeccf76c4",
+    "bytes": 8004782,
+    "original_host_error": "ProxyError when retrieving supplied giwmscdntwo.gov.np URL on 2026-12-10; identical named publication acquired from alternate official giwmscdnone.gov.np host."
+  },
+  "nrb_financial_sector.html": {
+    "url": "https://www.nrb.org.np/database-on-nepalese-economy/financial-sector/",
+    "resolved_url": "https://www.nrb.org.np/database-on-nepalese-economy/financial-sector/",
+    "retrieved_utc": "2026-12-10T09:24:19.865243+00:00",
+    "sha256": "474d1f86ea5230af9fd1aff234eb3e6837239bbba2a62b6a7bf4ca87359bcc68",
+    "bytes": 133095
+  },
+  "nrb_monthly_archives.html": {
+    "url": "https://www.nrb.org.np/category/monthly-statistics/?department=bfr",
+    "resolved_url": "https://www.nrb.org.np/category/monthly-statistics/?department=bfr",
+    "retrieved_utc": "2026-12-10T09:24:21.896499+00:00",
+    "sha256": "b21fb4b8030c4ab4ecbb08372a85da5b15a6c359fea6b6a9c735e1bac9810c7d",
+    "bytes": 129598
+  },
+  "nrb_database_readme.html": {
+    "url": "https://www.nrb.org.np/database-on-nepalese-economy/read-me/",
+    "resolved_url": "https://www.nrb.org.np/database-on-nepalese-economy/read-me/",
+    "retrieved_utc": "2026-12-10T09:24:20.888593+00:00",
+    "sha256": "9b5749c5d7e1c93c712ed2b32496c97934f0abb0fcb1e445b1de1de9cce684b9",
+    "bytes": 118435
+  },
+  "wdi_nepal_metadata.html": {
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/NPL",
+    "resolved_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/NPL",
+    "retrieved_utc": "2026-12-10T09:24:18.594948+00:00",
+    "sha256": "7af5f0cdc3a60265bd7fad1ed80cef90f46b8af63aaec83c581be9cf9c1d28c7",
+    "bytes": 53199
+  },
+  "wdi_year_alignment.html": {
+    "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/201203-are-all-wdi-series-on-a-calendar-year-reporting-pe",
+    "resolved_url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/201203-are-all-wdi-series-on-a-calendar-year-reporting-pe",
+    "retrieved_utc": "2026-12-10T09:24:20.183255+00:00",
+    "sha256": "30b56e5adae2a03fbb5c5a34084919b3a5e511310e408b837ca256d405fbacc4",
+    "bytes": 221967
+  },
+  "nrb_remittances_2008.pdf": {
+    "url": "https://www.nrb.org.np/contents/uploads/2019/12/NRB_Working_Paper-NRB-WP-04-Apr_2008_Mobilizing_Remittances_for_Productive_Use__A-Policy-Oriented_Approach-Bhubanesh_Pant.pdf",
+    "resolved_url": "https://www.nrb.org.np/contents/uploads/2019/12/NRB_Working_Paper-NRB-WP-04-Apr_2008_Mobilizing_Remittances_for_Productive_Use__A-Policy-Oriented_Approach-Bhubanesh_Pant.pdf",
+    "retrieved_utc": "2026-12-10T09:24:24.012852+00:00",
+    "sha256": "ecff838b44ea4778aa29592cc2659a9c7b266172185c3d1175dafb3b9e553ea5",
+    "bytes": 187669
+  },
+  "nrb_archives_page4.html": {
+    "url": "https://www.nrb.org.np/category/monthly-statistics/page/4/?department=bfr",
+    "retrieved_utc": "2026-12-10T09:25:49.014884+00:00",
+    "sha256": "54d6473db63811450ff14928ba864113d773aba5221b153a8ff2ff66031c8a05",
+    "bytes": 130092
+  },
+  "nrb_archives_page5.html": {
+    "url": "https://www.nrb.org.np/category/monthly-statistics/page/5/?department=bfr",
+    "retrieved_utc": "2026-12-10T09:25:49.478772+00:00",
+    "sha256": "363919dc75b54fe80c42c4c9778385c7854ebf5bd663e9472c365659a546c5b7",
+    "bytes": 130104
+  },
+  "nrb_archives_page6.html": {
+    "url": "https://www.nrb.org.np/category/monthly-statistics/page/6/?department=bfr",
+    "retrieved_utc": "2026-12-10T09:25:49.228090+00:00",
+    "sha256": "e94022807621dd01525685babb0e783e211dc6093d30b32f6350a7f0a03d11ab",
+    "bytes": 130015
+  },
+  "nrb_archives_page16.html": {
+    "url": "https://www.nrb.org.np/category/monthly-statistics/page/16/?department=bfr",
+    "retrieved_utc": "2026-12-10T09:25:49.285934+00:00",
+    "sha256": "a669230d563df3635b3776d5f5bc7786121aaf3e0e38ca343d242938ce56296d",
+    "bytes": 125592
+  },
+  "nrb_banking_statistics_july2023.xlsx": {
+    "url": "https://www.nrb.org.np/contents/uploads/2023/08/Asar_2080_Publish.xlsx",
+    "retrieved_utc": "2026-12-10T09:27:34.360631+00:00",
+    "sha256": "f7340fa2aa8665acf98faf098396530c1a91e32b750f661fc1c38fb5e57781ec",
+    "bytes": 819375
+  },
+  "pwt110.xlsx": {
+    "url": "https://dataverse.nl/api/access/datafile/554105",
+    "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+    "publisher_sha1": "f6045409aae2b7e468ba7e97952cbd7cd530a9eb",
+    "copied_from_verified_local_cache_utc": "2026-12-10T09:27:34.384266+00:00",
+    "note": "Official original workbook reused only to cross-check FRED stock series against rnna; publisher catalog included."
+  },
+  "pwt_dataverse_catalog.json": {
+    "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/FABVLR",
+    "sha256": "5572393775fa8f534cbe147c3c6305f70fd156aa7dec9e232c6804b0bdb8018e",
+    "copied_from_verified_local_cache_utc": "2026-12-10T09:27:34.384505+00:00"
+  },
+  "wdi_remittance_country_series_metadata.json": {
+    "url": "https://api.worldbank.org/v2/sources/2/country/NPL/series/BX.TRF.PWKR.DT.GD.ZS/metadata?format=json",
+    "retrieved_utc": "2026-12-10T09:30:59.668700+00:00",
+    "sha256": "39f3b3e9c4c112231c6be9c367ad5cac0f47800cd79f64e5f14ba354808a1785",
+    "bytes": 4600
+  },
+  "nrb_monthly_sector_credit.xlsx": {
+    "url": "https://www.nrb.org.np/contents/uploads/2026/09/Loans-of-the-BFIs-Sectorwise-DDD.xlsx",
+    "retrieved_utc": "2026-12-10T09:51:23.238209+00:00",
+    "sha256": "9224e126cb84e458e492a5cd84b9feb59ff528b8318506602816ebc37d860124",
+    "bytes": 1279755
+  },
+  "nrb_statistics_links.html": {
+    "url": "https://www.nrb.org.np/departments/statistics-data-links/",
+    "retrieved_utc": "2026-12-10T09:51:19.511381+00:00",
+    "sha256": "c006eab2fe2d2011da6438fd724249c2abc7ee50e7708007c63178db33eb60f7",
+    "bytes": 132411
+  },
+  "wdi_source2_BX.TRF.PWKR.DT.GD.ZS_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/BX.TRF.PWKR.DT.GD.ZS?source=2&date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:51:20.037850+00:00",
+    "sha256": "c762d312152415f6ebf433acc0a532d7245e0034977f53d961cd59602798a2ba",
+    "bytes": 8283
+  },
+  "wdi_source2_NE.GDI.FTOT.ZS_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NE.GDI.FTOT.ZS?source=2&date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:51:17.495410+00:00",
+    "sha256": "70708c13e87365ab94769a1ca4a3c91221b6579eecb7dd12bfabdd0003b94508",
+    "bytes": 8070
+  },
+  "wdi_source2_NV.IND.MANF.ZS_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NV.IND.MANF.ZS?source=2&date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:51:17.052183+00:00",
+    "sha256": "dbbdb4b8b510a7dc0fa8a48ac2e4cd0660ecd68ac5ae57c5725fafc3ec5f1163",
+    "bytes": 7975
+  },
+  "wdi_source2_NV.IND.MANF.KD.ZG_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NV.IND.MANF.KD.ZG?source=2&date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:51:20.895512+00:00",
+    "sha256": "5b8e28c4c2a24631e9950e42c9079856aedf96edc5fd121282120611585c6dcf",
+    "bytes": 8319
+  },
+  "wdi_source2_NY.GDP.MKTP.KD.ZG_page1.json": {
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/NY.GDP.MKTP.KD.ZG?source=2&date=1991:2023&format=json&per_page=100&footnote=y&page=1",
+    "retrieved_utc": "2026-12-10T09:51:18.497013+00:00",
+    "sha256": "a63fb597a61a11fab9f939e7d8c0980f082f168c71727e12a4a86181c8a68a72",
+    "bytes": 7547
+  }
+}
