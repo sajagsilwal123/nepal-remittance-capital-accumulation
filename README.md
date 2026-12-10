@@ -534,35 +534,8 @@ NRB classification decisions are documented in:
 
 [`data/nrb_credit_classification_audit.csv`](data/nrb_credit_classification_audit.csv)
 
----
 
-## 15. Research Limitations
-
-- The annual analytical sample is relatively small.
-- Historical remittance reporting methodologies may differ.
-- Fiscal-year and calendar-year alignment requires careful interpretation.
-- Manufacturing credit classifications may vary across reporting periods.
-- Sectoral credit is an imperfect proxy for physical capital allocation.
-- Nonstationarity and omitted variables may affect the estimated relationships.
-- Preliminary OLS estimates identify conditional associations rather than causal effects.
-
----
-
-## 16. Selected Literature
-
-| Author | Publication | Year |
-|---|---|---:|
-| Robert Solow | A Contribution to the Theory of Economic Growth | 1956 |
-| Dani Rodrik | Premature Deindustrialization | 2016 |
-| S. K. Chaudhary | Remittances, Economic Growth and Investment Nexus: Evidence from Nepal | 2022 |
-| B. J. K. Chand | Impact of Remittances on Economic Structural Change in Nepal | 2024 |
-| Frank Westermann | Linkages between Sectoral Output Growth and Financial Development in Nepal | 2012 |
-| International Monetary Fund | Private Sector Credit in Nepal: Transitioning to a Sustainable Growth Path | 2024 |
-| World Bank | Nepal Country Economic Memorandum | 2025 |
-
----
-
-## 17. Author
+## 15. Author
 
 **Sajag Silwal**
 
