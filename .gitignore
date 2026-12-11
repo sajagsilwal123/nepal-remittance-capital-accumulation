@@ -1,6 +1,33 @@
-.DS_Store
+# Python environment
 .venv/
+venv/
 __pycache__/
+*.pyc
+
+# Jupyter temporary files
 .ipynb_checkpoints/
+
+# Temporary source downloads and processing files
+/data/raw/
+/data/cache/
+/data/tmp/
+/downloads/
+/.cache/
+/tmp/
+*.tmp
+*.temp
+*.log
 *.part
+*.refresh-tmp
+
+# Local environment and operating system files
 .env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Tool caches and local build output
+.ruff_cache/
+.pytest_cache/
+*.egg-info/

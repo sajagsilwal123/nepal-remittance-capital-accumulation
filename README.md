@@ -16,216 +16,59 @@ Peking University HSBC Business School (PHBS)
 
 ---
 
-## Overview
+An empirical research project on remittances, capital accumulation and structural transformation in Nepal, using a reproducible Python notebook workflow.
 
-This repository contains a reproducible empirical research workflow examining the relationship between remittance dependence, physical capital accumulation and structural transformation in Nepal.
+**Research area:** Development Economics · **Country:** Nepal
 
-The project uses historical macroeconomic and financial sector data obtained from official institutions, with Python-based data extraction, validation and econometric analysis.
+**Study period:** 1993–2023 · **Frequency:** Annual
 
-| Attribute | Details |
-|---|---|
-| Research area | Development Economics |
-| Country | Nepal |
-| Study period | 1993–2023 |
-| Data frequency | Annual |
-| Language | Python |
-| Environment | Jupyter Notebook |
+Data providers: World Bank WDI, Penn World Table/FRED and Nepal Rastra Bank. Nepal’s National Statistics Office provides supplementary publication and classification references. See [DATA_SOURCES.md](DATA_SOURCES.md) for detailed sources.
 
-## Data Sources
-
-All primary datasets are obtained from official, publicly accessible sources through APIs, structured datasets and statistical publications.
-
-### World Bank — World Development Indicators
-
-[Official Database](https://data.worldbank.org/country/nepal) · [API Documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation)
-
-| Dataset | Indicator | Source |
-|---|---|---|
-| Personal remittances received (% of GDP) | `BX.TRF.PWKR.DT.GD.ZS` | [Data](https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=NP) |
-| Gross fixed capital formation (% of GDP) | `NE.GDI.FTOT.ZS` | [Data](https://data.worldbank.org/indicator/NE.GDI.FTOT.ZS?locations=NP) |
-| Manufacturing value added (% of GDP) | `NV.IND.MANF.ZS` | [Data](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=NP) |
-| Manufacturing value added growth | `NV.IND.MANF.KD.ZG` | [Data](https://data.worldbank.org/indicator/NV.IND.MANF.KD.ZG?locations=NP) |
-| Real GDP growth | `NY.GDP.MKTP.KD.ZG` | [Data](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NP) |
-
-### Penn World Table / FRED
-
-Real physical capital stock is obtained from Penn World Table 11.0 through the Federal Reserve Economic Data database.
-
-| Dataset | Identifier | Source |
-|---|---|---|
-| Capital stock at constant national prices | `RKNANPNPA666NRUG` | [FRED](https://fred.stlouisfed.org/series/RKNANPNPA666NRUG) |
-| Penn World Table 11.0 | `rnna` | [PWT](https://www.rug.nl/ggdc/productivity/pwt/) |
-
-[Download Capital Stock CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RKNANPNPA666NRUG)
-
-### Nepal Rastra Bank
-
-Sectoral credit and banking statistics are obtained from Nepal Rastra Bank's financial sector databases and historical statistical publications.
-
-| Dataset | Format | Source |
-|---|---|---|
-| Financial sector database | Database | [Access](https://www.nrb.org.np/database-on-nepalese-economy/financial-sector/) |
-| Annual sector-wise credit | XLSX | [Download](https://www.nrb.org.np/contents/uploads/2026/09/Loan-to-the-BFIs-Sectorwise.xlsx) |
-| Monthly sector-wise credit | XLSX | [Download](https://www.nrb.org.np/contents/uploads/2026/09/Loans-of-the-BFIs-Sectorwise-DDD.xlsx) |
-| Monthly banking statistics | Historical publications | [Access](https://www.nrb.org.np/category/monthly-statistics/?department=bfr) |
-| Bank supervision reports | PDF | [NRB](https://www.nrb.org.np/) |
-| Financial stability reports | PDF | [NRB](https://www.nrb.org.np/) |
-
-### Supplementary Sources
-
-- [National Statistics Office, Nepal](https://nsonepal.gov.np/)
-- [International Monetary Fund — Nepal](https://www.imf.org/en/Countries/NPL)
-- [World Bank — Nepal](https://www.worldbank.org/en/country/nepal)
-
-Historical source references and data provenance are maintained within the repository.
-
----
-
-## Repository Structure
+## Repository structure
 
 ```text
-nepal-remittance-capital-accumulation/
-│
-├── src/
-│   ├── data_extraction.ipynb
-│   ├── data_cleaning.ipynb
-│   └── preliminary_analysis.ipynb
-│
-├── data/
-│   ├── raw/
-│   │   ├── world_bank/
-│   │   ├── fred_pwt/
-│   │   └── nrb/
-│   │
-│   ├── extracted/
-│   ├── processed/
-│   └── source_manifest.csv
-│
-├── outputs/
-├── requirements.txt
-├── .gitignore
-└── README.md
+src/
+  data_extraction.ipynb
+  data_cleaning.ipynb
+  preliminary_analysis.ipynb
+  config.py
+data/
+  extracted/
+  processed/
+  source_manifest.csv
+outputs/
+requirements.txt
+requirements-dev.txt
+ruff.toml
+README.md
+DATA_SOURCES.md
 ```
 
-## Workflow
+## Notebook workflow
 
-```mermaid
-flowchart LR
-    A[Data Sources] --> B[Extraction]
-    B --> C[Cleaning and Validation]
-    C --> D[Analytical Dataset]
-    D --> E[Empirical Analysis]
-```
+1. [Extract source data](src/data_extraction.ipynb)
+2. [Clean and validate data](src/data_cleaning.ipynb)
+3. [Run preliminary analysis](src/preliminary_analysis.ipynb)
 
-| Notebook | Description |
-|---|---|
-| [`data_extraction.ipynb`](src/data_extraction.ipynb) | Acquisition and extraction of source datasets |
-| [`data_cleaning.ipynb`](src/data_cleaning.ipynb) | Data cleaning, validation and transformation |
-| [`preliminary_analysis.ipynb`](src/preliminary_analysis.ipynb) | Descriptive and econometric analysis |
+Run the notebooks in order. The extraction notebook uses the retained CSV datasets by default; set `REFRESH_SOURCE_DATA = True` in its setup cell to retrieve and validate updated source data. Refresh stops for review if official observations differ from the retained research vintage.
 
----
+## Installation and execution
 
-## Installation
-
-### Prerequisites
-
-- Python 3.13
-- Git
-- Jupyter Notebook or JupyterLab
-
-### 1. Clone the repository
+Use Python 3.13.
 
 ```bash
 git clone https://github.com/sajagsilwal123/nepal-remittance-capital-accumulation.git
-
 cd nepal-remittance-capital-accumulation
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-**macOS / Linux**
-
-```bash
-source .venv/bin/activate
-```
-
-**Windows**
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```bash
+python3 -m venv .venv
+source .venv/bin/activate       # Windows: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-```
-
-### 4. Launch JupyterLab
-
-```bash
 jupyter lab
 ```
 
-## Execution
+Open the notebooks in JupyterLab, select the virtual environment’s Python kernel, and run them in the order above.
 
-Run the notebooks sequentially:
-
-```text
-1. src/data_extraction.ipynb
-2. src/data_cleaning.ipynb
-3. src/preliminary_analysis.ipynb
-```
-
-Alternatively, execute from the command line:
-
-```bash
-jupyter nbconvert --to notebook --execute --inplace src/data_extraction.ipynb
-
-jupyter nbconvert --to notebook --execute --inplace src/data_cleaning.ipynb
-
-jupyter nbconvert --to notebook --execute --inplace src/preliminary_analysis.ipynb
-```
-
-### Offline Execution
-
-Existing local source datasets can be reused by enabling offline mode.
-
-**macOS / Linux**
-
-```bash
-export NEPAL_OFFLINE=1
-```
-
-**Windows PowerShell**
-
-```powershell
-$env:NEPAL_OFFLINE = "1"
-```
-
----
-
-## Reproducibility
-
-The project maintains separate raw, extracted and processed datasets to support reproducibility, data validation and source traceability.
-
-Original source files are preserved, and missing observations are retained without artificial interpolation.
-
----
+For code formatting checks, install `requirements-dev.txt`, then run `ruff check src` and `ruff format --check src`.
 
 ## Author
 
-**Sajag Silwal**
-
-Master of Finance  
-Peking University HSBC Business School (PHBS)
-
----
-
-<div align="center">
-<sub>Development Economics · Empirical Research · PHBS</sub>
-</div>
+**Sajag Silwal** · Peking University HSBC Business School (PHBS)
