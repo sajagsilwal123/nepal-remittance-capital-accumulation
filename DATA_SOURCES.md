@@ -44,6 +44,21 @@ Annual and monthly workbook entries, source periods, worksheet names, cell locat
 
 NRB supporting metadata: [Database Description workbook](https://www.nrb.org.np/contents/uploads/2022/07/Database-Description-for-public.xlsx) and [General Information note](https://www.nrb.org.np/contents/uploads/2022/07/General-Information.docx). The latter documents NRB’s mid-June to mid-July reporting-date convention.
 
+### Candidate historical manufacturing observations
+
+A provisional bank-level extraction for 2015–2020 is retained in [data/candidates/nrb_historical_manufacturing_credit.csv](data/candidates/nrb_historical_manufacturing_credit.csv). It records the reported manufacturing and total-credit rows, named bank columns, source URLs and printed/PDF page references. The extraction code is in [src/nrb_credit.py](src/nrb_credit.py).
+
+**Final source and historical comparability verification is pending.** The manifest labels this file `candidate` / `pending_final_verification`. These observations are excluded from the accepted analytical dataset, classification decisions and regression samples. They must not be promoted merely because extraction and arithmetic checks run successfully.
+
+| Source year | Candidate PDF pages | Printed pages | Leading Class A columns per page |
+|---|---|---|---|
+| 2015 | 37–38 | 36–37 | 20, 10 |
+| 2016 | 34–35 | 36–37 | 19, 9 |
+| 2017 | 33–35 | 31–33 | 12, 12, 4 |
+| 2018 | 32–34 | 31–33 | 12, 12, 4 |
+| 2019 | 33–36 | 31–34 | 9, 9, 9, 1 |
+| 2020 | 33–36 | 31–34 | 6, 7, 7, 7 |
+
 ### Historical NRB PDF publications
 
 All PDF publication URLs used as historical NRB references are listed below. “Not specified in manifest” means the source ledger does not record a table or page locator for that publication.
@@ -72,7 +87,9 @@ All PDF publication URLs used as historical NRB references are listed below. “
 
 ## 5. Data storage policy
 
-After the relevant contents have been successfully extracted, validated and converted into structured CSV datasets, original PDFs, Excel workbooks and API responses are temporary inputs and are not permanently stored in the working repository. Validated CSV data and the source manifest retain extracted values, source URLs, checksums and available extraction references. The extraction notebook downloads refreshed inputs into temporary storage and validates outputs before replacing retained CSVs.
+After the relevant contents have been successfully extracted, validated and converted into structured CSV datasets, original PDFs, Excel workbooks and API responses are temporary inputs and are not permanently stored in the working repository. Validated CSV data and the source manifest retain extracted values, source URLs, checksums and available extraction references. The extraction notebook downloads refreshed inputs into temporary storage and compares them with the retained research vintage before accepting verification metadata.
+
+Refresh retries temporary download failures with bounded timeouts and backoff. An unavailable FRED web metadata page does not block numerical verification against the official PWT workbook. A PWT fallback may verify identical capital-stock values while the retained FRED provenance and CSV stay unchanged.
 
 The default workflow reuses validated CSVs. When `REFRESH_SOURCE_DATA = True`, downloads and candidate extracts stay in a temporary directory. Candidates are compared with the retained CSVs before source verification metadata is accepted. A changed observation, failed extraction or unavailable required source stops refresh and preserves the established research vintage; original publications and candidate files are removed when the temporary stage closes.
 
@@ -90,4 +107,3 @@ Relevant extracted data and classification records:
 - [NRB credit year reconciliation](data/nrb_credit_year_reconciliation.csv)
 - [NRB manufacturing classification metadata](data/nrb_manufacturing_classification.csv)
 - [Validated annual research dataset](data/processed/annual_nepal_data.csv)
-

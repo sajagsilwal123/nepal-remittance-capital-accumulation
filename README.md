@@ -32,7 +32,9 @@ src/
   data_cleaning.ipynb
   preliminary_analysis.ipynb
   config.py
+  nrb_credit.py
 data/
+  candidates/
   extracted/
   processed/
   source_manifest.csv
