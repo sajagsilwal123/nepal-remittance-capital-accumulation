@@ -15,6 +15,9 @@ INDICATORS = {
     "gM": "NV.IND.MANF.KD.ZG",
     "GDP_growth": "NY.GDP.MKTP.KD.ZG",
 }
+# Descriptive figure input, kept outside the analytical dataset and model specifications.
+REMITTANCE_USD_INDICATOR = "BX.TRF.PWKR.CD.DT"
+INVESTMENT_USD_INDICATOR = "NE.GDI.FTOT.CD"
 FRED_SERIES = "RKNANPNPA666NRUG"
 FIGURE_DPI = 300
 

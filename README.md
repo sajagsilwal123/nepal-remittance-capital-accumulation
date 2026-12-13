@@ -83,7 +83,8 @@ nepal-remittance-capital-accumulation/
 ├── ruff.toml
 ├── .gitignore
 ├── README.md
-└── DATA_SOURCES.md
+├── DATA_SOURCES.md
+└── FINAL_CHECKLIST.md
 ```
 
 | Directory | Purpose |
@@ -93,7 +94,7 @@ nepal-remittance-capital-accumulation/
 | `data/extracted/` | Structured source datasets |
 | `data/processed/` | Validated analytical datasets |
 | `data/nrb_*.csv` | Credit classification and reconciliation records |
-| `outputs/` | Five final PNG outputs |
+| `outputs/` | Five PNG outputs, including the combined remittance and fixed capital formation figure |
 
 ---
 
@@ -205,6 +206,7 @@ The settings in [ruff.toml](ruff.toml) cover Python files and notebooks.
 |---|---|
 | [DATA_SOURCES.md](DATA_SOURCES.md) | Complete dataset documentation and official source links |
 | [Source Manifest](data/source_manifest.csv) | Structured data provenance |
+| [FINAL_CHECKLIST.md](FINAL_CHECKLIST.md) | Final execution, numerical and document checks |
 | [Requirements](requirements.txt) | Research environment dependencies |
 | [Development Requirements](requirements-dev.txt) | Optional development dependencies |
 
